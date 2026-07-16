@@ -1,0 +1,32 @@
+name: RAG Faithfulness Eval
+
+# Runs the Phase 3 quality gate on every pull request into main.
+# If the average faithfulness score drops below the threshold in
+# config.py, this job fails and blocks the merge.
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build the index
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python build_index.py
+
+      - name: Run faithfulness eval
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python -m eval.run_eval

@@ -1,0 +1,8 @@
+IT Security Policy — Acme Widgets Inc.
+
+All employees must enable multi-factor authentication (MFA) on their company
+email and any system containing customer data. Laptops must have full-disk
+encryption enabled and are automatically locked after 5 minutes of inactivity.
+Employees must complete security awareness training within their first 30 days
+and annually thereafter. Suspected phishing emails should be reported to
+security@acmewidgets.example immediately and never forwarded to colleagues.

@@ -1,0 +1,7 @@
+Remote Work Policy — Acme Widgets Inc.
+
+Employees may work remotely up to 3 days per week, subject to manager approval.
+Fully remote arrangements require VP-level sign-off and are reviewed every 6 months.
+Remote employees must be reachable during core hours, 10am-4pm in their local time zone.
+All remote work requires a stable internet connection of at least 25 Mbps and use of
+company-issued VPN software when accessing internal systems.

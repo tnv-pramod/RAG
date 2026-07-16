@@ -1,0 +1,8 @@
+Leave Policy — Acme Widgets Inc.
+
+Full-time employees accrue 18 days of paid time off (PTO) per year, accrued monthly.
+Sick leave is separate from PTO and provides 10 days per year, which do not roll over.
+Parental leave is 12 weeks paid for the primary caregiver and 4 weeks paid for the
+secondary caregiver, available after 6 months of continuous employment.
+Unused PTO up to 5 days may be carried over into the next calendar year; anything
+beyond that is forfeited on December 31st.

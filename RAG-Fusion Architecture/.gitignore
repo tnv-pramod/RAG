@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+bm25_index.pkl
+.pytest_cache/
+.venv/
+venv/

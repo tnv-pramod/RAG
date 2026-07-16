@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "question": "How many days per week can employees work remotely without special approval?",
+    "reference_answer": "Up to 3 days per week; a fully remote arrangement needs VP-level sign-off.",
+    "manually_verified": true
+  },
+  {
+    "id": 2,
+    "question": "How much paid time off do full-time employees get per year?",
+    "reference_answer": "18 days of PTO per year, accrued monthly.",
+    "manually_verified": true
+  },
+  {
+    "id": 3,
+    "question": "How many weeks of paid parental leave does the primary caregiver get?",
+    "reference_answer": "12 weeks paid for the primary caregiver.",
+    "manually_verified": true
+  },
+  {
+    "id": 4,
+    "question": "What is the daily meal expense limit while traveling for business?",
+    "reference_answer": "$40 per day.",
+    "manually_verified": true
+  },
+  {
+    "id": 5,
+    "question": "When is a receipt required for an expense, and how quickly must it be submitted?",
+    "reference_answer": "For expenses over $75, an itemized receipt must be uploaded within 14 days of purchase.",
+    "manually_verified": true
+  },
+  {
+    "id": 6,
+    "question": "After how many minutes of inactivity do company laptops lock automatically?",
+    "reference_answer": "5 minutes.",
+    "manually_verified": true
+  },
+  {
+    "id": 7,
+    "question": "What should an employee do if they suspect a phishing email?",
+    "reference_answer": "Report it to security@acmewidgets.example immediately, and never forward it to colleagues.",
+    "manually_verified": true
+  },
+  {
+    "id": 8,
+    "question": "How many sick days do employees get per year, and do unused ones roll over?",
+    "reference_answer": "10 sick days per year, and they do not roll over.",
+    "manually_verified": true
+  }
+]

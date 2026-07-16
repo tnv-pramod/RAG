@@ -1,0 +1,7 @@
+Expense Policy — Acme Widgets Inc.
+
+Employees may expense meals up to $40 per day while traveling for business.
+All expenses over $75 require an itemized receipt uploaded to the expense system
+within 14 days of the purchase. Airfare must be booked in economy class unless
+the flight is longer than 6 hours, in which case premium economy is allowed.
+Personal expenses, alcohol, and first-class upgrades are never reimbursable.
